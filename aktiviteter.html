@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teknikdagen Activites</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Teknikdagen</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="aktiviteter.html" class="active">Activities</a>
+            <a href="anmalan.html">Apply</a>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+
+        <h2>Explore Our Activites</h2>
+
+        <p>
+            Be sure to look through all of them 
+            to find what matches your interests
+            Much Love From The Team
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <div class="filter-container">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="programming">
+                Programming
+            </button>
+
+            <button class="filter-btn" data-filter="gaming">
+                Gaming
+            </button>
+
+            <button class="fliter-btn" data-filter="technology">
+                Technology
+            </button>
+        </div>
+
+            <div class="card-container" id="activity-list">
+
+                <!-- Activity 1 of 6 -->
+                <div class="card activity-card" data-catagory="programming">
+                    <div class="card-icon">🌐</div>
+                    <h3>Web Development</h3>
+
+                        <p>
+                            Learn how to create your own websites
+                            using HTML, CSS and Javascript.
+                            Fun fact, all of those make this website function
+                            like it does thanks to our dev team
+                        </p>
+
+                        <span class="tag">Programming</span>
+
+                        <label class="select-activity">
+                            <input type="checkbox" value="Web Development">
+                            select Activity
+                        </label>
+                </div>
+
+                <!-- Activity 2 of 6 -->
+                
+                <div class="card activity-card" data-catagory="gaming">
+                    <div class="card-icon">🎮</div>
+
+                    <h3>Game Development</h3>
+
+                    <p>
+                        Create your own computer games and learn
+                        about game mechanics, design and programming.
+                    </p>
+
+                    <span class="tag">Gaming</span>
+
+                    <label class="select-activity">
+                        <input type="checkbox" value="Game Development">
+                        select Avtivity
+                    </label>
+
+                </div>
+
+                <!-- Activity 3 of 6 -->
+                
+                <div class="card activity-card" data-catagory="Programming">
+
+                    <div class="card-icon">🐍</div>
+
+                    <h3>Python Programming</h3>
+
+                    <p>
+                        Get started with our snake in programming,
+                        otherwise known as Python, create small programs, solve
+                        problems and learn the basics of coding.
+                    </p>
+
+                    <span class="tag">Programming</span>
+
+                    <label class="select-activity">
+                        <input type="checkbox" value="Pythion programming">
+                        Select Activity
+                    </label>
+                        </div>
+
+            <!-- Activity 4 of 6 -->
+
+            <div class="card activity-card" data-category="technology">
+
+                <div class="card-icon">🔐</div>
+
+                <h3>Cybersecurity</h3>
+
+                <p>
+                    Learn how to protect computers,
+                    information and personal data
+                    from digital threats,
+                    maybe even learn something more interesting
+                    if you ask nicely
+                </p>
+
+                <span class="tag">Technology</span>
+
+                <label class="select-activity">
+                    <input type="checkbox" value="Cybersecurity">
+                    Select Activity
+                </label>
+
+            </div>
+
+            <!-- Activity 5 of 6 -->
+
+            <div class="card activity-card" data-category="technology">
+
+                <div class="card-icon">🖥️</div>
+
+                <h3>PC Building</h3>
+
+                <p>
+                    Learn about the different parts
+                    of a computer and discover how
+                    to build your own PC, and how it works
+                </p>
+
+                <span class="tag">Technology</span>
+
+                <label class="select-activity">
+                    <input type="checkbox" value="PC Building">
+                    Select Activity
+                </label>
+
+            </div>
+
+            <!-- Activity 6 of 6 -->
+
+            <div class="card activity-card" data-category="programming">
+
+                <div class="card-icon">🤖</div>
+
+                <h3>AI and Machine Learning</h3>
+
+                <p>
+                    Explore artificial intelligence or AI
+                    and learn how computers can analyse
+                    information and learn from data.
+                </p>
+
+                <span class="tag">Programming</span>
+
+                <label class="select-activity">
+                    <input type="checkbox" value="AI and Machine Learning">
+                    Select Activity
+                </label>
+
+            </div>
+                
+        </div>
+        <div class="apply-section">
+            <h2>Found Something Interesting?</h2>
+
+            <p>
+                Select one or multiple of our activities
+                and continue to the application page. 
+            </p>
+
+            <a href="anmalan.html">
+                Go to Application
+            </a>
+        </div>
+    </section>
+
+    <footer>© 2026 Teknikdagen | Explore. Learn. Create.</footer>
+</body>
+</html>

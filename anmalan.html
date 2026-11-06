@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teknikdagen Apply</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Teknikdagen</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="aktiviteter.html">Activities</a>
+            <a href="anmalan.html" class="active">Apply</a>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+
+        <h2>Apply for an Activity</h2>
+
+        <p>
+            Fill in your information and select 
+            activites you would like to participate in.
+        </p>
+        
+    </section>
+
+    <section class="application-container">
+
+        <form id="application-form">
+
+            <h2>Your Information</h2>
+
+            <label for="name">Full name</label>
+
+            <input 
+                type="text"
+                id="name"
+                placeholder="Enter your full name please"
+                required
+            >
+
+            <label for="age">Age</label>
+
+            <input 
+                type="number" 
+                id="age"
+                placeholder="Enter your age please"
+                min="1"
+                max="120"
+                required
+            >
+
+            <h2>Choose Your Activites</h2>
+
+            <p>You can select multiple if you want.</p>
+
+            <div id="application-activities">
+                
+                <label>
+                    <input type="checkbox" value="Web Development">
+                    Web Development
+                </label>
+
+                <label>
+                    <input type="checkbox" value="Game Development">
+                    Game Development
+                </label>
+
+                <label>
+                    <input type="checkbox" value="Python Programming">
+                    Python Programming
+                </label>
+
+                <label>
+                    <input type="checkbox" value="Cybersecurity">
+                    Cybersecurity
+                </label>
+
+                <label>
+                    <input type="checkbox" value="PC Building">
+                    PC Building
+                </label>
+
+                <label>
+                    <input type="checkbox" value="AI and Machine Learning">
+                    AI and Machine Learning
+                </label>
+
+            </div>
+
+            <label for="message">
+                Why are you interested in these activites?
+            </label>
+
+            <textarea 
+                id="message"
+                rows="5"
+                placeholder="Tell us a little about your interests..."
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Submit Application
+            </button>
+
+            <p class="form-message"></p>
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 TechZone | Explore. Learn. Create.</p>
+    </footer>
+
+</body>
+</html>
