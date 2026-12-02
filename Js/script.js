@@ -1,5 +1,4 @@
-
-// ACTIVITY FILTERS
+// activity filter
 
 const filterButtons = document.querySelectorAll(".filter-btn");
 const activityCards = document.querySelectorAll(".activity-card");
@@ -35,7 +34,7 @@ filterButtons.forEach(function(button) {
 });
 
 
-// SAVE SELECTED ACTIVITIES
+// save selected activites
 
 const activityCheckboxes = document.querySelectorAll(
     ".activity-card input[type='checkbox']"
@@ -65,7 +64,7 @@ activityCheckboxes.forEach(function(checkbox) {
 });
 
 
-// LOAD SELECTED ACTIVITIES ON APPLY PAGE
+// load selected on apply page
 
 const applicationCheckboxes = document.querySelectorAll(
     "#application-activities input[type='checkbox']"
@@ -88,7 +87,7 @@ if (applicationCheckboxes.length > 0) {
 }
 
 
-// APPLICATION FORM
+// application form
 
 const applicationForm = document.getElementById("application-form");
 
